@@ -1,0 +1,139 @@
+
+<nav class="navbar fixed-top navbar-light bg-light ">
+<div class="container">
+
+    <div class="call_us">
+
+
+    </div>
+
+    <div class="headersocial_icons">
+
+        <ul class="ul_list">
+
+            <li><a href="#" data-toggle="tooltip" data-placement="bottom"><img style="margin-left:60px;"
+                        src="images/whatsapp.webp" class="img-responsive" alt="advice" width="auto"
+                        height="35"></a></li>
+
+
+
+            <li><img style="margin-left: 600px" src="images/advice_logo.webp"
+                    class="img-responsive visible-lg visible-sm visible-md" alt="advice"></li>
+
+        </ul>
+
+    </div>
+
+    <div class="header_eml">
+
+        <p><span class="glyphicon glyphicon-envelope"></span>&nbsp;&nbsp;advicepak@gmail.com</p>
+
+    </div>
+
+</div>
+
+
+
+</nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nav {
+    background-color: #3bb375;
+    height: 20px;
+}
+.call-us{
+    height: 38px;
+    margin-top: 0px;
+}
+.headersocial_icons {
+    float: left;
+    margin-left: 20px;
+    margin-top: 8px;
+}
+.ul_list {
+    padding: 0;
+    margin: 0;
+}
+.headersocial_icons ul li {
+    display: inline-block;
+    list-style: outside none none;
+}
+.headersocial_icons ul li img {
+    height: 23px;
+    padding: 1px;
+}
+.header_eml {
+    float: right;
+    margin-top: -5px;
+    margin-right: 20px;
+}
+.header_eml p {
+    color: white;
+}
+ 
+    .fixed-margin {
+        margin-top: 33px !important;
+    }
+
+.glyphicon-align-justify {
+    font-size: 35px;
+    padding-top: 35px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel" style="margin-left: 150px;margin-right: 150px;">
+    <div class="carousel-inner" >
+      <div class="carousel-item active">
+        <img src="images/1.webp" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="images/2.webp" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="images/3.webp" class="d-block w-100" alt="...">
+        <div class="carousel-item">
+            <img src="images/4.webp" class="d-block w-100" alt="...">
+          </div>
+          <div class="dots" aria-hidden="true">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+      </div>
+    </div>
